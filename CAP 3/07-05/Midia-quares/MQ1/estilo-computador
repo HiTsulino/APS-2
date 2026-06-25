@@ -1,0 +1,16 @@
+body{
+    width: 90%;
+    margin: auto;
+    max-width: 1800px;
+}
+section{
+    width: 30%;
+    float: left;
+}
+section img{
+    max-width: 100%;
+}
+section:last-of-type{
+    width: 30%;
+    float: left;
+}

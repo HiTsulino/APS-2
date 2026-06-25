@@ -1,0 +1,18 @@
+body{
+            width: 90%;
+            margin: auto;
+            max-width: 1800px;
+        }
+        section {
+            width: 45%;
+            float: left;
+            margin: auto 2.5%;
+        }
+        section img { 
+                width: 100%;
+         }
+        section:last-of-type{
+            width: 95%;
+            float: none;
+            margin: none;
+        }  

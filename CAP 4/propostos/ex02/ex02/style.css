@@ -1,0 +1,38 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+table, th, td {
+  border: 1px solid #01316a;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+th{
+    min-width: 52px;
+    padding: 4px 33px;
+    color: white;
+    background-color: #01316a;
+    border: white thin solid;
+    border-bottom: none;
+    text-transform: uppercase;
+}
+td{
+    font-weight: 500;
+}
+
+tfoot{
+    text-align: center;
+    background-color: #01316a;
+    color: white;
+}
+
+tfoot td{
+    font-size: 22px;
+    font-weight: 900;
+    padding: 5%;
+}
+
+body{
+    padding: 13% 28%;
+}

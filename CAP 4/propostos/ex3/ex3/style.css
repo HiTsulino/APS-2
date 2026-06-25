@@ -1,0 +1,86 @@
+body{
+    width: 1000px;
+    margin: auto;
+}
+header{
+    text-align: center;
+}
+header h1{
+    background-color: black;
+    color: white;
+    border-bottom: solid 9px #c4d6a8;
+    margin-top:0;
+}
+header figure{
+    margin-bottom: 0;
+}
+div{
+    width: 150px;
+    float: left;
+
+}
+div ul{
+    padding: 0;
+}
+div ul li{
+    list-style: none;
+    padding: 10px;
+    font-weight: bold;
+    border-top: solid thin;
+}
+div ul li:last-child{
+    border-bottom: solid thin;;
+}
+div ul li a{
+    text-decoration: none;
+    color: black;
+    
+}
+main{
+    width: 620px;
+    float: left;
+    margin-left: 40px;
+    margin-right: 40px;
+    text-align: justify;
+}
+main img{
+    float: left;
+    padding-right: 20px;
+    padding-bottom: 20px;
+}
+main h1{
+    border-bottom: solid #000;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+main h2{
+    text-align: right;
+    margin-bottom: 0;
+    margin-top: 0;
+    font-size: small;
+}
+section{
+    width: 150px;
+    float: right;
+}
+section h2{
+    border-bottom: solid thin #c4d6a8;
+    margin-bottom: 0;
+}
+.horario{
+    text-align: right;
+    color: #c4d6a8;
+    margin-top: 0;
+}
+.link{
+    color: red;
+    text-align: right;
+    display: block;
+}
+footer{
+    text-align: center;
+    clear: both;
+    background-color: black;
+    color: white;
+    border-top: solid 9px #c4d6a8;
+}

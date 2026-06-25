@@ -1,0 +1,22 @@
+body{
+    width: 90%;
+    margin: auto;
+    max-width: 1800px;
+}
+section {
+    width: 90%;
+    float: none;
+    margin: auto;
+}
+section img { 
+        width: 100%;
+ }
+
+.soGrande.soMedio{
+    display: none;
+}
+
+.soPequeno{
+    display: block;
+}
+              
